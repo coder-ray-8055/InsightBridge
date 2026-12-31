@@ -1,0 +1,3 @@
+baseline,model,relative_mae_reduction_percent,absolute_mae_reduction_rupees,mape_difference_percentage_points,evaluation_days
+Seasonal Naive,Holt-Winters,15.068665106489116,1087.3441107520357,1.3710965312472467,56
+28-Day Moving Average,Holt-Winters,56.39248191967781,7925.378549527543,18.63130977711097,56
